@@ -37,3 +37,4 @@ build/
 ### Proprietary Forage / JPMorgan course material — kept local, never published ###
 _private/
 services/transaction-incentive-api.jar
+CLAUDE.md
